@@ -13,6 +13,12 @@ Built and maintained by [AMALOR](https://amalor.ai).
 
 ---
 
+## Planned: self-service check (waitlist)
+
+We are considering a self-service check of your Microsoft 365 identity setup with a report in German. It is **not available yet**; nothing is sold today. If that is useful to you, you can join the waitlist (German page): [amalor.ai/de/security-warteliste](https://amalor.ai/de/security-warteliste/?utm_source=github&utm_medium=readme&utm_campaign=wl-2026-12&utm_content=showcase-readme).
+
+---
+
 ## The problem
 
 Most Microsoft 365 tenants in the Mittelstand were set up years ago and hardened by hand, if at all:
